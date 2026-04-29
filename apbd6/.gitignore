@@ -1,0 +1,47 @@
+# ======================
+# Build results
+# ======================
+bin/
+obj/
+
+# ======================
+# Rider / Visual Studio
+# ======================
+.vs/
+.idea/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# ======================
+# Logs
+# ======================
+*.log
+
+# ======================
+# ASP.NET Core
+# ======================
+appsettings.Development.json
+appsettings.*.local.json
+
+# ======================
+# OS files
+# ======================
+.DS_Store
+Thumbs.db
+
+# ======================
+# Secrets (IMPORTANT)
+# ======================
+secrets.json
+
+# ======================
+# Publish output
+# ======================
+publish/
+
+# ======================
+# Docker (if used later)
+# ======================
+docker-compose.override.yml
