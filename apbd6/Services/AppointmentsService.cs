@@ -121,7 +121,7 @@ public class AppointmentService(IConfiguration configuration) : IAppointmentServ
     command.Connection = connection;
 
 
-    command.CommandText = "SELECT 1 FROM Patients WHERE IdPatient = @id AND IsActive = 1";
+    command.CommandText = """SELECT 1 FROM Patients WHERE IdPatient = @id AND IsActive = 1""";
     command.Parameters.AddWithValue("@id", dto.IdPatient);
 
     var patient = await command.ExecuteScalarAsync();
@@ -130,7 +130,7 @@ public class AppointmentService(IConfiguration configuration) : IAppointmentServ
 
     command.Parameters.Clear();
 
-    command.CommandText = "SELECT 1 FROM Doctors WHERE IdDoctor = @id AND IsActive = 1";
+    command.CommandText = """SELECT 1 FROM Doctors WHERE IdDoctor = @id AND IsActive = 1""";
     command.Parameters.AddWithValue("@id", dto.IdDoctor);
 
     var doctor = await command.ExecuteScalarAsync();
@@ -254,7 +254,7 @@ public class AppointmentService(IConfiguration configuration) : IAppointmentServ
     }
 
 
-    command.CommandText = "SELECT 1 FROM Patients WHERE IdPatient = @id AND IsActive = 1";
+    command.CommandText = """SELECT 1 FROM Patients WHERE IdPatient = @id AND IsActive = 1""";
     command.Parameters.AddWithValue("@id", dto.IdPatient);
 
     var patient = await command.ExecuteScalarAsync();
@@ -264,7 +264,7 @@ public class AppointmentService(IConfiguration configuration) : IAppointmentServ
     command.Parameters.Clear();
 
 
-    command.CommandText = "SELECT 1 FROM Doctors WHERE IdDoctor = @id AND IsActive = 1";
+    command.CommandText = """SELECT 1 FROM Doctors WHERE IdDoctor = @id AND IsActive = 1""";
     command.Parameters.AddWithValue("@id", dto.IdDoctor);
 
     var doctor = await command.ExecuteScalarAsync();
